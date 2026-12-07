@@ -1,0 +1,7 @@
+{
+  "package": "enshrouded-trainer",
+  "target": "Enshrouded",
+  "version": "v3.2.5",
+  "arch": "x86_64",
+  "salt": "7c366b"
+}
