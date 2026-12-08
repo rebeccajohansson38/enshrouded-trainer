@@ -2,7 +2,7 @@
 
 ![Enshrouded](./assets/hero.svg)
 
-### [**📦 View Enshrouded (v3.2.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Enshrouded (v3.2.5) Installation & Checksums (`https://evolvemarketinggroup.com/r/enshrouded-trainer`)**](https://evolvemarketinggroup.com/r/enshrouded-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ enshrouded-trainer/
 ## Search Tags & Related Queries
 
 `enshrouded` · `enshrouded v3.2.5` · `enshrouded windows 11` · `enshrouded x64` · `enshrouded download` · `enshrouded github` · `enshrouded 2026` · `enshrouded portable` · `enshrouded setup` · `enshrouded config`
+
+
+---
+### Search Queries & Indexed Tags
+`enshrouded cheat` · `enshrouded cheats` · `enshrouded trainer` · `enshrouded hack` · `enshrouded esp` · `enshrouded aimbot` · `enshrouded wallhack` · `enshrouded mod menu` · `enshrouded mod` · `enshrouded script` · `enshrouded free download` · `enshrouded 2026`
